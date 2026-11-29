@@ -1,0 +1,8 @@
+{
+  "name": "Mobil Sport di Kejar Polisi",
+  "description": "Game edukasi 3D interaktif tentang Asal Usul Kedatangan Nenek Moyang Bangsa Indonesia. Kendarai mobil sport, hindari kejaran polisi, dan jawab pertanyaan sejarah di jalan raya!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
